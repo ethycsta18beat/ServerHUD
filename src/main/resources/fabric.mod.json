@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "serverhud",
+  "version": "${version}",
+  "name": "ServerHUD",
+  "description": "Displays the current Minecraft server address on the right side of the HUD.",
+  "authors": ["ethycsta18beat"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.ethycsta18beat.serverhud.ServerHudClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.2",
+    "fabric-api": ">=0.155.2+26.2"
+  }
+}
